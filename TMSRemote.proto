@@ -249,6 +249,7 @@ service TMSRemote {
 
     //START SNIPPET: Positions API
     rpc setLoadedInstrumentPosition(SetInstrumentPositionRequest) returns (Void);
+    rpc setLoadedCashPosition(SetCashPositionRequest) returns (Void);
     //END SNIPPET: Positions API
 
     // See service comments on top related to the subscriptions.

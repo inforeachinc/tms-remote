@@ -38,6 +38,15 @@ message SetInstrumentPositionRequest {
     double shortValue = 8;      // short cash (in given ccy) for given instrument - corresponds to short quantity, i.e. value obtained from selling shares
     Fields customValues = 9;    // custom loaded values to be stored for instrument position
 }
+
+message SetCashPositionRequest {
+    string currency = 1;        // currency of given cash position numbers
+    string categoryType = 2;    // category type to update cash position for, can be empty if global cash position numbers are provided
+    string categoryName = 3;    // category name for given type to update cash position for, can be empty if global cash position numbers are provided
+    double longValue = 4;       // long cash in given currency
+    double shortValue = 5;      // short cash in given currency
+    Fields customValues = 6;    // custom loaded values to be stored for cash position
+}
 //END SNIPPET: Positions API
 
 message SubscribeForCashPositionsRequest {
